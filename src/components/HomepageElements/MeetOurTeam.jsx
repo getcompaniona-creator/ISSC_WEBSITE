@@ -4,18 +4,14 @@ import teams from '../../Assets/Images/Ankush_Tiwari-removebg-preview.png';
 import { Link } from "react-router-dom";
 import { Heading3, Heading4, Heading2, BodyText, SmallText } from "../../utils/Typography";
 import Mayank_Image from "../../Assets/Images/Mayank.png";
-import Pulkit_Gupta from "../../Assets/Images/Pulkit_Gupta.jpg";
-import Shubham_Singhal from "../../Assets/Images/Shubham.png";
 import Amit_Saini from "../../Assets/Images/AMIT_IMAGE.png";
 import Aman_kedia from "../../Assets/Images/AMAN_KEDIA_IMAGE.png"
-import Manish_Pulwaria from "../../Assets/Images/MP_IMAGE.jpg";
 import Praveen_Miglani from "../../Assets/Images/PM_IMAGE.png";
 import Vineet_sir from "../../Assets/Images/Vineet_sir.png";
 import Maam from "../../Assets/Images/Maam.png";
 import Bob_image from "../../Assets/Images/Bob_image.png";
 import Shaurya_Rastogi from "../../Assets/Images/Shaurya_Rastogi.png";
 import Rishab_Bachhawat from "../../Assets/Images/Rishab_Bachhawat.jpg";
-import Manish_Jodhani from "../../Assets/Images/Manish_Jodhani.jpg";
 const teamMembers = [
   {
     id: 1,
@@ -78,18 +74,6 @@ const teamMembers = [
     }
   },
   {
-    id: 6,
-    name: "Manish Phalwaria",
-    role: "Senior Manager",
-    image: Manish_Pulwaria,
-    bgColor: "bg-green-200",
-    shortDescription: "Senior Manager at ISSC | CA",
-    details: {
-      introduction:
-        "As a Senior Manager, he oversees data transformation and migration projects, manages the US tax team, and participates in the review process for US tax forms (Form 1040, 1120, 1065, and 1120-S). He also leads, coordinates, and manages Due Diligence projects (for both Buy-side and Sell-side), advisory clients, and audits for private clients in the UK, US, and the Netherlands. With 10 years of experience, he is a results-driven professional skilled in data migration and transformation projects, assurance, US tax, due diligence, transaction advisory, statutory audits, ICFR, and SOX reporting. He is a Chartered Accountant from the Institute of Chartered Accountants of India and holds a Bachelor’s Degree in Commerce from Shri Ram College of Commerce, one of India’s most esteemed colleges. Known for his excellent communication and interpersonal skills, he fosters positive working environments, even under high-pressure and deadline-driven conditions. He is motivated by delivering high-quality work and adding value to his clients and team",
-    }
-  },
-  {
     id: 5,
     name: "Shaurya Rastogi",
     role: "Senior Manager",
@@ -101,18 +85,6 @@ const teamMembers = [
         "Shaurya Rastogi is a qualified Chartered Accountant with over 10 years of post-qualification experience across Indian practice and global audit engagements. He brings extensive expertise in Assurance, Audit, ICFR, and SOX Compliance. He has built a strong professional track record through his association with esteemed organizations such as Deloitte Haskins & Sells, EY GDS, and Deloitte USI. Throughout his career, he has worked with diverse clients across various geographies and industries, developing strong proficiency in global audit and reporting frameworks, including IFRS, US GAAP, Ind AS, and other international standards. He combines deep technical knowledge with a strategic, business-focused approach to deliver high-quality financial and operational solutions. His blend of professional expertise, leadership capabilities, and commitment to innovation enables organizations to enhance compliance, strengthen governance, improve operational efficiency, and achieve sustainable business growth."
   }
 },
- {
-    id: 7,
-    name: "Shubham Singhal",
-    role: "Senior Manager | CA",
-    image: Shubham_Singhal,
-    bgColor: "bg-blue-200",
-    shortDescription: "Senior Manager at ISSC.",
-    details: {
-      introduction:
-        "A seasoned audit professional with over 8.5 years of experience across Deloitte Haskins & Sells, EY GDS, and Deloitte USI, he brings deep expertise in audit and assurance services for listed and large private enterprises. His core strengths include PCAOB audits, financial reporting under US GAAP, risk assessment, and internal controls. In addition to leading complex engagements and mentoring teams, he has played an active role in driving audit excellence through talent development, recruitment, onboarding, and capability-building initiatives."
-    },
-  },
   {
     id: 13,
     name: "Aman Kedia",
@@ -160,32 +132,6 @@ const teamMembers = [
     details: {
       introduction:
         "",
-    },
-  },
-  {
-    id: 10,
-    name: "Pulkit Gupta",
-    tagLine: "Designing Engaging User Experiences with Code",
-    role: "Manager",
-    image: Pulkit_Gupta,
-    bgColor: "bg-green-200",
-    shortDescription: "Manager at ISSC",
-    details: {
-      introduction:
-        "Pulkit Gupta brings 14+ years of experience in financial operations, spanning accounts payable and receivable, order-to-cash, and record-to-report functions. He has led initiatives that cut costs by 3% and built SOPs that lifted operational efficiency across teams. His expertise spans financial compliance, SOX, audit, budgeting, and FP&A, backed by hands-on proficiency in SAP HANA, Oracle, and other ERP platforms. He currently oversees US and UK tax operations for individuals, trusts, and corporates, and has a strong track record in training and developing early-career talent.",
-    },
-  },
-  {
-    id: 14,
-    name: "Manish Jodhani",
-    tagLine: "Designing Engaging User Experiences with Code",
-    role: "Manager | CA",
-    image: Manish_Jodhani,
-    bgColor: "bg-green-200",
-    shortDescription: "Manager at ISSC",
-    details: {
-      introduction:
-        "Manish Jodhani is a Manager in the firm’s Audit Practice, specializing in External Audit and Assurance with over 7  years of post qualification professional experience, including more than 5 years of experience with EY and Deloitte USI. He has led and managed audit engagements across diverse geographic locations such as US, Belgium, Netherlands and Hospitality France. In addition to his audit expertise, he has experience in Indian direct and indirect taxation. He has also been part of multiple automation projects in EY. He is known for his commitment, attention to detail, strong technical skills and people management skills",
     },
   },
 ];

@@ -1,11 +1,8 @@
 import { useParams } from "react-router-dom";
 import { Heading4, Heading2, BodyText } from "../../utils/Typography";
 import Mayank_Image from "../../Assets/Images/Mayank.png";
-import Pulkit_Gupta from "../../Assets/Images/Pulkit_Gupta.jpg";
-import Shubham_Singhal from "../../Assets/Images/Shubham.png";
 import Amit_Saini from "../../Assets/Images/AMIT_IMAGE.png";
 import Aman_kedia from "../../Assets/Images/AMAN_KEDIA_IMAGE.png"
-import Manish_Pulwaria from "../../Assets/Images/MP_IMAGE.jpg";
 import Praveen_Miglani from "../../Assets/Images/PM_IMAGE.png";
 import teams from '../../Assets/Images/Ankush_Tiwari-removebg-preview.png';
 import Vineet_sir from "../../Assets/Images/Vineet_sir.png";
@@ -14,7 +11,6 @@ import Bob_image from "../../Assets/Images/Bob_image.png";
 import Sanket_sir from "../../Assets/Images/Sanket_sir.png";
 import Shaurya_Rastogi from "../../Assets/Images/Shaurya_Rastogi.png";
 import Rishab_Bachhawat from "../../Assets/Images/Rishab_Bachhawat.jpg";
-import Manish_Jodhani from "../../Assets/Images/Manish_Jodhani.jpg";
 const teamMembers = [
   {
     id: 1,
@@ -77,30 +73,6 @@ const teamMembers = [
   }
 },
   {
-    id: 6,
-    name: "Manish Phalwaria",
-    role: "Senior Manager | CA",
-    image: Manish_Pulwaria,
-    bgColor: "bg-red-200",
-    shortDescription: "Senior Manager at ISSC | Chartered Accountant | SRCC’14",
-    details: {
-      introduction:
-        "As a Senior Manager, Manish plays a key role in overseeing data transformation and migration projects, managing the US tax team, and contributing to the review of US tax filings. He leads and coordinates due diligence engagements on both the buy-side and sell-side, and provides advisory and audit services to private clients across the UK and US. With over 10 years of experience, Manish brings a results-driven approach and deep technical expertise across data migration, assurance, US taxation, transaction advisory, statutory audits, ICFR, and SOX reporting. He is a Chartered Accountant, certified by the Institute of Chartered Accountants of India, and holds a Bachelor’s degree in Commerce from Shri Ram College of Commerce, one of India’s most prestigious institutions. Recognised for his dynamic skill set and commitment to innovation, he actively champions automation initiatives and accounting technology solutions across projects.",
-    },
-  },
-  {
-    id: 7,
-    name: "Shubham Singhal",
-    role: "Senior Manager | CA",
-    image: Shubham_Singhal,
-    bgColor: "bg-blue-200",
-    shortDescription: "Senior Manager at ISSC.",
-    details: {
-      introduction:
-        "A seasoned audit professional with over 8.5 years of experience across Deloitte Haskins & Sells, EY GDS, and Deloitte USI, he brings deep expertise in audit and assurance services for listed and large private enterprises. His core strengths include PCAOB audits, financial reporting under US GAAP, risk assessment, and internal controls. In addition to leading complex engagements and mentoring teams, he has played an active role in driving audit excellence through talent development, recruitment, onboarding, and capability-building initiatives."
-    },
-  },
-  {
     id: 8,
     name: "Ankush Tiwari",
     role: "Senior Manager | CA",
@@ -122,19 +94,6 @@ const teamMembers = [
     details: {
       introduction:
         "Amit Saini is a Manager in the firm’s Audit Practice, specializing in External Audit and Assurance. With over 10 years of professional experience, including 5 years with PwC and EY India, he has led and managed audit engagements across diverse industries such as Pharmaceuticals, Food & Beverage, and Hospitality. In addition to his audit expertise, Amit has experience in U.S. Taxation, including the preparation and filing of Forms 1120, 1120S, 1065, and 1040. He is a Chartered Accountant (CA) and a member of the Institute of Chartered Accountants of India (ICAI), known for his strong technical knowledge, attention to detail, and commitment to delivering high-quality client service."
-    },
-  },
-  {
-    id: 10,
-    name: "Pulkit Gupta",
-    tagLine: "Designing Engaging User Experiences with Code",
-    role: "Manager",
-    image: Pulkit_Gupta,
-    bgColor: "bg-green-200",
-    shortDescription: "Manager at ISSC",
-    details: {
-      introduction:
-        "Pulkit Gupta brings 14+ years of experience in financial operations, spanning accounts payable and receivable, order-to-cash, and record-to-report functions. He has led initiatives that cut costs by 3% and built SOPs that lifted operational efficiency across teams. His expertise spans financial compliance, SOX, audit, budgeting, and FP&A, backed by hands-on proficiency in SAP HANA, Oracle, and other ERP platforms. He currently oversees US and UK tax operations for individuals, trusts, and corporates, and has a strong track record in training and developing early-career talent.",
     },
   },
   {
@@ -172,19 +131,6 @@ const teamMembers = [
     details: {
       introduction:
         "Aman Kedia has over 7 years of experience in audit and assurance across diverse industries, including Manufacturing, Trading, Logistics, Banking, and Educational Institutions. He has led statutory, tax, internal, and concurrent audits, showcasing versatility as both a team leader and an individual contributor. Aman also brings specialized experience in providing analytics and CAATTs support for Financial Services and Wealth Management audits. Well-versed in Ind AS, IFRS, Dutch GAAP, US GAAP, and UK GAAP, Aman is recognized for his strong analytical skills, attention to detail, and commitment to delivering high-quality assurance services. As a Manager, Aman also plays a key role in overseeing data transformation and migration projects and working with the UK audit team, bringing a results-oriented approach and strong technical expertise to every engagement. Aman is a Chartered Accountant certified by the Institute of Chartered Accountants of India and holds a Bachelor's degree in Commerce from Calcutta University."
-    },
-  },
-   {
-    id: 14,
-    name: "Manish Jodhani",
-    tagLine: "Designing Engaging User Experiences with Code",
-    role: "Manager | CA",
-    image: Manish_Jodhani,
-    bgColor: "bg-green-200",
-    shortDescription: "Manager at ISSC",
-    details: {
-      introduction:
-        "Manish Jodhani is a Manager in the firm’s Audit Practice, specializing in External Audit and Assurance with over 7  years of post qualification professional experience, including more than 5 years of experience with EY and Deloitte USI. He has led and managed audit engagements across diverse geographic locations such as US, Belgium, Netherlands and Hospitality France. In addition to his audit expertise, he has experience in Indian direct and indirect taxation. He has also been part of multiple automation projects in EY. He is known for his commitment, attention to detail, strong technical skills and people management skills",
     },
   },
 ];

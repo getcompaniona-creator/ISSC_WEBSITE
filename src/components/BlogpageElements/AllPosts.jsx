@@ -32,14 +32,6 @@ const posts = [
     description: "How US businesses can adapt to evolving IRS regulations and state-level requirements...",
     author: "Vasu Narula",
     date: "Jan 25, 2025",
-  },
-  {
-    id: 5,
-    image: "https://images.pexels.com/photos/7054801/pexels-photo-7054801.jpeg",
-    title: "The Importance of Audits and How the Landscape is Changing",
-    description: "Explore how audits are evolving from compliance checks to strategic tools for insight...",
-    author: "Manish Pulwaria",
-    date: "Feb 25, 2025",
   }
 ];
 

@@ -1,5 +1,4 @@
 import Vasu_Narula from "../../Assets/Images/Vasu_Narula.png";
-import Manish_Pulwaria from "../../Assets/Images/MP_IMAGE.jpg";
 import Praveen_Miglani from "../../Assets/Images/PM_IMAGE.png";
 import Ankush_Tiwari from '../../Assets/Images/Ankush_Tiwari-removebg-preview.png';
 import Sanket_sir from "../../Assets/Images/Sanket_sir.png";
@@ -143,42 +142,6 @@ const insights = [
     ],
     conclusionHeading: "Turning Compliance into Advantage",
     conclusionContent: "The US tax environment will continue to evolve, and businesses must remain proactive. With the right combination of technology and expertise, organizations can turn tax compliance from a burden into a competitive advantage.",
-    buttons: [
-      { text: "Subscribe", icon: <FaBell className="mr-2" /> },
-      { text: "Share", icon: <FaShareAlt className="mr-2" /> }
-    ],
-    socialLinks: [
-      { icon: <FaFacebook className="text-blue-600" />, link: "https://facebook.com" },
-      { icon: <FaTwitter className="text-blue-400" />, link: "https://twitter.com" }
-    ]
-  },
-  {
-    id: 5,
-    authorImage: Manish_Pulwaria,
-    author: "Manish Pulwaria",
-    date: "Feb 25, 2025",
-    title: "The Importance of Audits and How the Landscape is Changing",
-    description: "How audits are evolving from compliance-driven checks to strategic tools for insight and risk management in today's business environment.",
-    content: "Audits have long been a cornerstone of trust in business. By providing independent assurance on financial statements, audits help build credibility with investors, regulators, and other stakeholders.",
-    images: ["https://images.unsplash.com/photo-1577100078279-b3445eae827c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDF8fHxlbnwwfHx8fHw%3D"],
-    sections: [
-      {
-        subheading: "From Compliance to Insight",
-        subcontent: "Traditionally, audits were seen as compliance-driven checks to verify accuracy in financial reporting. While this remains important, audits are increasingly being viewed as tools for insight and risk management."
-      },
-      {
-        subheading: "Technology-Driven Transformation",
-        subcontent: "Advancements such as data analytics, Artificial Intelligence (AI), and continuous auditing techniques allow auditors to examine larger volumes of transactions in real time, identifying risks and anomalies more effectively."
-      }
-    ],
-    additionalHeading: "Value-Added Audit Approach",
-    additionalContent: "With rising complexity, many businesses are turning to consulting and offshoring partners to support their audit needs. External teams bring technical expertise and leverage advanced tools.",
-    bulletPoints: [
-      { icon: <FaCheckCircle className="text-green-500" />, text: "Implement continuous auditing techniques for real-time risk detection" },
-      { icon: <FaChartLine className="text-blue-500" />, text: "Use data analytics to identify operational inefficiencies and improvement areas" }
-    ],
-    conclusionHeading: "Strategic Audit Advantage",
-    conclusionContent: "Audits remain essential for ensuring trust and accountability, but their role is expanding. Organizations that view audits as an opportunity will be better positioned to strengthen governance and achieve long-term success.",
     buttons: [
       { text: "Subscribe", icon: <FaBell className="mr-2" /> },
       { text: "Share", icon: <FaShareAlt className="mr-2" /> }
